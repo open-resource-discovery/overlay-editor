@@ -17,7 +17,7 @@ The library's public surface — entry points, subpaths, and bundled CSS — is 
 
 ## Install
 
-Requires Node.js ≥ 22, npm ≥ 10, and React 18 or 19.
+Requires Node.js ≥ 22.23.5, npm ≥ 10.9.9, and React 18 or 19.
 
 ```bash
 npm install @open-resource-discovery/overlay-editor
@@ -54,6 +54,8 @@ website/             Docusaurus site (docs + interactive playground)
 ```
 
 ## Development
+
+Development requires Node.js ≥ 26 and npm ≥ 11.20.0.
 
 ```bash
 npm install              # root (library) dependencies
