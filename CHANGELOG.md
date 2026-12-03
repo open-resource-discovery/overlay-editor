@@ -7,26 +7,6 @@ This project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.htm
 
 ## [unreleased]
 
-## [[0.2.4](https://github.com/open-resource-discovery/overlay-editor/releases/tag/rel/0.2.4)] - 2026-12-03
-
-### Added
-
-- Added CI tests on Node.js 22.23.5, 24, and 26, plus an isolated packed-library installation and import check on the minimum supported Node.js version.
-
-### Changed
-
-- Declared Node.js 22.23.5 and npm 10.9.9 as the library's minimum supported versions and aligned Node.js type definitions with Node 22. Library builds and releases use the minimum Node version; website development and builds use Node 26.
-- Pinned `@open-resource-discovery/ui-components` to 0.3.2 and updated `lucide-react` to 1.87.0, `react-resizable-panels` to 4.27.0, and `zustand` to 5.1.0.
-- Updated development tooling: Vite 8.4.1, `@vitejs/plugin-react` 6.3.1, ESLint 10.16.0, `typescript-eslint` 8.74.0, jsdom 31.0.1, and Prettier 3.10.2.
-- Moved website asset preparation into the explicit start and build commands so standalone assets are generated when lifecycle scripts are disabled.
-- Added Renovate safeguards to preserve the declared runtime requirements, pinned maintainer npm, workflow Node versions, and Node 22 type definitions while continuing to update action digests.
-
-### Security
-
-- Hardened root and website dependency installation with npm 11.20.0, reproducible lockfiles, exact version saving, disabled lifecycle scripts, strict peer resolution, and a two-day minimum release age.
-- Restricted CI credentials and permissions, limited release and deployment jobs to main, added review owners for workflow and dependency configuration, and updated the reviewed shared preview and release action pins. PR previews now run only for branches in the same repository.
-- Resolved npm audit findings in root and website dependencies, including `cross-spawn`, Terser, `ws`, and webpack middleware. Added targeted `tinypool` 2.1.2 and `websocket-driver` 0.8.2 overrides for Docusaurus and SockJS; both dependency trees passed npm audit with zero vulnerabilities.
-
 ## [[0.2.3](https://github.com/open-resource-discovery/overlay-editor/releases/tag/rel/0.2.3)] - 2026-09-23
 
 ### Changed
