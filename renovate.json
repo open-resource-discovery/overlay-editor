@@ -1,4 +1,30 @@
 {
   "$schema": "https://docs.renovatebot.com/renovate-schema.json",
-  "extends": ["helpers:pinGitHubActionDigests"]
+  "extends": ["helpers:pinGitHubActionDigests"],
+  "packageRules": [
+    {
+      "description": "Review changes to supported runtimes and the pinned maintainer npm separately.",
+      "matchManagers": ["npm"],
+      "matchDepTypes": [
+        "engines",
+        "packageManager",
+        "devEngines.runtime",
+        "devEngines.packageManager"
+      ],
+      "enabled": false
+    },
+    {
+      "description": "Keep library Node types on the lowest supported Node major.",
+      "matchManagers": ["npm"],
+      "matchFileNames": ["package.json"],
+      "matchPackageNames": ["@types/node"],
+      "allowedVersions": "^22.0.0"
+    },
+    {
+      "description": "Preserve minimum-Node library checks and the website runtime while updating action digests.",
+      "matchManagers": ["github-actions"],
+      "matchPackageNames": ["node"],
+      "enabled": false
+    }
+  ]
 }
