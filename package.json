@@ -115,7 +115,7 @@
     "vitest": "5.1.0"
   },
   "overrides": {
-    "dompurify": "3.4.17",
+    "dompurify": "3.5.1",
     "js-yaml": ">=4.3.1",
     "postcss": "8.5.32",
     "undici": "8.12.4"
