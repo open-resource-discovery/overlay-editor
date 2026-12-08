@@ -45,7 +45,7 @@
     "uuid": "^14.0.2",
     "websocket-driver": "0.8.3",
     "@docusaurus/core": {
-      "tinypool": "2.1.2"
+      "tinypool": "2.2.0"
     }
   },
   "browserslist": {
