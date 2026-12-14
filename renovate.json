@@ -21,10 +21,20 @@
       "allowedVersions": "^22.0.0"
     },
     {
-      "description": "Preserve minimum-Node library checks and the website runtime while updating action digests.",
+      "description": "Review changes to other CI and website runtimes separately.",
       "matchManagers": ["github-actions"],
-      "matchPackageNames": ["node"],
+      "matchPackageNames": ["node", "actions/node-versions"],
       "enabled": false
+    },
+    {
+      "description": "Allow stable runtime updates within the lowest supported Node major.",
+      "matchManagers": ["github-actions"],
+      "matchPackageNames": ["node", "actions/node-versions"],
+      "matchCurrentValue": "/^22(?:\\.|$)/",
+      "versioning": "npm",
+      "allowedVersions": "^22.0.0",
+      "ignoreUnstable": true,
+      "enabled": true
     }
   ]
 }
