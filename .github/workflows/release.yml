@@ -76,7 +76,7 @@ jobs:
           fetch-depth: 0
           persist-credentials: true # Needed by the release/push step
       - name: Create GitHub Release
-        uses: open-resource-discovery/github-release@c6c82cdb2b5c0076f2f470b9e018504b3e791e1c # main
+        uses: open-resource-discovery/github-release@f43da457dceb494012526e0631eb9234aa5dc4c9 # main
         with:
           tag-template: "rel/<version>"
           version: ${{ inputs.version }}
